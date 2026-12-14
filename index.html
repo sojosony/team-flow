@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>TeamFlow | Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="app-shell">
+      <aside class="sidebar" id="primary-sidebar" aria-label="Primary sidebar">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <p class="nav-section-label">WORKSPACE</p>
+          <ul class="navigation-list">
+            <li>
+              <a class="nav-link nav-link--current" href="#dashboard" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="7" height="7" rx="1.5"></rect>
+                  <rect x="13.5" y="3.5" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3.5" y="13.5" width="7" height="7" rx="1.5"></rect>
+                  <rect x="13.5" y="13.5" width="7" height="7" rx="1.5"></rect>
+                </svg>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <span class="nav-link nav-link--placeholder" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3.5 7.5h7l2 2h8v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"></path>
+                  <path d="M3.5 7.5v-2a2 2 0 0 1 2-2h4l2 2h6"></path>
+                </svg>
+                <span>Projects</span>
+              </span>
+            </li>
+            <li>
+              <span class="nav-link nav-link--placeholder" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="17" rx="2"></rect>
+                  <path d="M8 9h8M8 13h8M8 17h5M8 2.5v3M16 2.5v3"></path>
+                </svg>
+                <span>Tasks</span>
+              </span>
+            </li>
+            <li>
+              <span class="nav-link nav-link--placeholder" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="9" cy="8" r="3"></circle>
+                  <path d="M3.5 20v-1a5.5 5.5 0 0 1 11 0v1zM16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4v1"></path>
+                </svg>
+                <span>Team Members</span>
+              </span>
+            </li>
+            <li>
+              <span class="nav-link nav-link--placeholder" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 20V11M10 20V5M16 20v-7M22 20V8"></path>
+                </svg>
+                <span>Reports</span>
+              </span>
+            </li>
+            <li>
+              <span class="nav-link nav-link--placeholder" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.6.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.6-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.9l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.6-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.6.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.9z"></path>
+                </svg>
+                <span>Settings</span>
+              </span>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <div class="main-panel">
+        <header class="topbar" id="topbar">
+          <button
+            class="menu-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-controls="primary-sidebar"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+          <a class="brand-link" href="#dashboard" aria-label="TeamFlow dashboard">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" rx="4"></rect>
+              <rect x="18" y="2" width="12" height="12" rx="4" opacity="0.62"></rect>
+              <rect x="2" y="18" width="12" height="12" rx="4" opacity="0.62"></rect>
+              <rect x="18" y="18" width="12" height="12" rx="4"></rect>
+            </svg>
+            <span class="brand-name">TeamFlow</span>
+          </a>
+          <div class="topbar-actions">
+            <span class="notification-icon" role="img" aria-label="Notifications">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path>
+              </svg>
+            </span>
+            <div class="profile-display" id="profile-display">
+              <span class="profile-avatar" id="profile-initials" aria-hidden="true">AM</span>
+              <span class="profile-copy">
+                <span class="profile-name" id="profile-name">Alex Morgan</span>
+                <span class="profile-role" id="profile-role">Project Manager</span>
+              </span>
+            </div>
+          </div>
+        </header>
+        <main class="main-content" id="main-content">
+          <p class="storage-error" id="storage-error" role="alert" hidden></p>
+          <div class="dashboard" id="dashboard">
+            <section class="welcome-section" aria-labelledby="page-title">
+              <div>
+                <p class="eyebrow">WORKSPACE OVERVIEW</p>
+                <h1 class="page-title" id="page-title">Welcome back, team</h1>
+                <p class="welcome-copy">
+                  Here’s what’s happening across your projects today.
+                </p>
+              </div>
+              <p class="welcome-note">Your team, all in one place.</p>
+            </div>
+
+            <section class="summary-section" aria-label="Project and task summary">
+              <div class="summary-grid">
+                <article class="summary-card" aria-labelledby="total-projects-label">
+                  <div class="summary-card__top">
+                    <h2 class="summary-label" id="total-projects-label">Total Projects</h2>
+                    <span class="summary-icon summary-icon--purple" aria-hidden="true">P</span>
+                  </div>
+                  <p class="summary-value" data-summary-value="totalProjects">0</p>
+                  <p class="summary-note" id="project-summary-empty" hidden>
+                    No projects are available.
+                  </p>
+                </article>
+
+                <article class="summary-card" aria-labelledby="active-projects-label">
+                  <div class="summary-card__top">
+                    <h2 class="summary-label" id="active-projects-label">Active Projects</h2>
+                    <span class="summary-icon summary-icon--green" aria-hidden="true">A</span>
+                  </div>
+                  <p class="summary-value" data-summary-value="activeProjects">0</p>
+                </article>
+
+                <article class="summary-card" aria-labelledby="total-tasks-label">
+                  <div class="summary-card__top">
+                    <h2 class="summary-label" id="total-tasks-label">Total Tasks</h2>
+                    <span class="summary-icon summary-icon--blue" aria-hidden="true">T</span>
+                  </div>
+                  <p class="summary-value" data-summary-value="totalTasks">0</p>
+                  <p class="summary-note" id="task-summary-empty" hidden>
+                    No tasks are available.
+                  </p>
+                </article>
+
+                <article class="summary-card" aria-labelledby="completed-tasks-label">
+                  <div class="summary-card__top">
+                    <h2 class="summary-label" id="completed-tasks-label">Completed Tasks</h2>
+                    <span class="summary-icon summary-icon--amber" aria-hidden="true">✓</span>
+                  </div>
+                  <p class="summary-value" data-summary-value="completedTasks">0</p>
+                </article>
+              </div>
+            </section>
+
+            <div class="content-grid">
+              <section class="content-panel projects-panel" aria-labelledby="recent-projects-title">
+                <div class="panel-heading">
+                  <div>
+                    <p class="eyebrow">YOUR WORKSPACE</p>
+                    <h2 class="panel-title" id="recent-projects-title">Recent Projects</h2>
+                  </div>
+                  <span class="panel-caption">Latest updates</span>
+                </div>
+                <div class="project-list" id="recent-projects-list"></div>
+                <p class="empty-state" id="projects-empty-state" hidden>
+                  No recent projects to display.
+                </p>
+              </section>
+
+              <section class="content-panel activity-panel" aria-labelledby="recent-activities-title">
+                <div class="panel-heading">
+                  <div>
+                    <p class="eyebrow">TEAM UPDATES</p>
+                    <h2 class="panel-title" id="recent-activities-title">Recent Activity</h2>
+                  </div>
+                </div>
+                <ul class="activity-list" id="recent-activities-list"></ul>
+                <p class="empty-state" id="activities-empty-state" hidden>
+                  No recent activity to display.
+                </p>
+              </section>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
